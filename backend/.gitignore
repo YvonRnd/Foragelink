@@ -1,0 +1,38 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.pid.lock
+
+# Cache
+.npm/
+.cache/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Debug
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
