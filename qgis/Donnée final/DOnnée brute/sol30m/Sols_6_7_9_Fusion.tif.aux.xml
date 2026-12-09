@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>loam</Description>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">6</MDI>
+      <MDI key="STATISTICS_MAXIMUM">9</MDI>
+      <MDI key="STATISTICS_MEAN">8.1500565297923</MDI>
+      <MDI key="STATISTICS_STDDEV">1.3518234012157</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">52.78</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

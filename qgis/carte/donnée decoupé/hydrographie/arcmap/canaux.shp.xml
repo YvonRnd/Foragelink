@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="fr"><Esri><CreaDate>20260607</CreaDate><CreaTime>21133000</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\StreamToFeature" Date="20260607" Time="211330">StreamToFeature StreamO_Con_1 FlowDir_Fill1 "D:\M2\Mémoire M2\Donnée final\donnée decoupé\hydrographie\arcmap\canaux.shp" SIMPLIFY</Process></lineage></DataProperties></Esri></metadata>
