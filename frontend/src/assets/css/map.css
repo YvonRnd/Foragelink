@@ -1,0 +1,88 @@
+/*
+ * map.css — ForageLink
+ * Leaflet overrides : popup, z-index, scrollbar, attribution
+ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar       { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 58, 237, 0.4);
+  border-radius: 50px;
+}
+
+/* ── Leaflet z-index ── */
+.leaflet-container  { z-index: 20; }
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom     { z-index: 20; }
+.leaflet-popup-pane { z-index: 500; }
+.leaflet-tile-pane  { opacity: 0.82; }
+.leaflet-control-zoom { display: none; }
+
+/* ── Attribution ── */
+.leaflet-control-attribution {
+  background: rgba(6, 5, 20, 0.75) !important;
+  color: rgba(226, 232, 240, 0.5) !important;
+  backdrop-filter: blur(8px);
+  border-radius: 6px 0 0 0 !important;
+  font-size: 0.68rem !important;
+  padding: 2px 8px !important;
+}
+.leaflet-control-attribution a {
+  color: #06b6d4 !important;
+}
+
+/* ── Popup wrapper ── */
+.leaflet-popup-content-wrapper {
+  background: rgba(10, 9, 24, 0.94) !important;
+  color: #e2e8f0 !important;
+  border: 1px solid rgba(139, 92, 246, 0.28) !important;
+  border-radius: 16px !important;
+  backdrop-filter: blur(24px) !important;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(139, 92, 246, 0.1),
+    0 0 40px rgba(124, 58, 237, 0.08) !important;
+  padding: 0 !important;
+}
+
+/* ── Popup content ── */
+.leaflet-popup-content {
+  margin: 16px 18px !important;
+  font-family: 'Space Grotesk', sans-serif;
+  color: #e2e8f0 !important;
+  line-height: 1.5 !important;
+}
+
+/* ── Popup tip (flèche) masquée — design sans flèche ── */
+.leaflet-popup-tip-container {
+  display: none !important;
+}
+
+/* ── Bouton fermeture ── */
+.leaflet-popup-close-button {
+  color: rgba(226, 232, 240, 0.35) !important;
+  font-size: 1.1rem !important;
+  top: 10px !important;
+  right: 12px !important;
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 6px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: color 0.15s, background 0.15s !important;
+}
+.leaflet-popup-close-button:hover {
+  color: #e2e8f0 !important;
+  background: rgba(139, 92, 246, 0.15) !important;
+}
+
+/* ── Evite le fond blanc par défaut sur les DivIcon ── */
+.leaflet-div-icon {
+  background: transparent !important;
+  border: none !important;
+}
